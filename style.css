@@ -30,7 +30,7 @@ h1 {
     margin-bottom: 35px;
 }
 
-.projects a {
+.trepled a {
     display:inline-block;
     width: 220px;
      margin: 15px auto;
@@ -44,7 +44,7 @@ h1 {
     transition: 0.3s;
 }
 
-.projects a:hover {
+.trepled a:hover {
     background-color: #ff004c;
     color: #f8f8f8;
 }
@@ -62,7 +62,7 @@ h1 {
         margin-bottom: 24px;
     }
 
-    .projects a {
+    .trepled a {
         width: 100%;
         margin: 12px 0;
         padding: 15px;
