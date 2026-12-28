@@ -6,7 +6,7 @@
 
 body {
     min-height: 100vh;
-    background-color: #101820;
+    background-color: #4897a5;
     color: white;
     font-family: Arial, sans-serif;
     text-align: center;
@@ -19,7 +19,7 @@ body {
 }
 
 h1 {
-    color: #ff0062;
+    color: #000000;
     font-size: 40px;
     margin-bottom: 14px;
 }
@@ -31,8 +31,10 @@ h1 {
 }
 
 .projects a {
-    display: inline-block;
-    background-color: #eb2585;
+    display:inline-block;
+    width: 220px;
+     margin: 15px auto;
+    background-color: #000000;
     color: white;
     text-decoration: none;
     padding: 18px 28px;
@@ -43,6 +45,6 @@ h1 {
 }
 
 .projects a:hover {
-    background-color: #00fff7;
-    color: #101820;
+    background-color: #ff004c;
+    color: #f8f8f8;
 }
